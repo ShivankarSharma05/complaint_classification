@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+data/
+dataset/
+models/
+backups/
+outputs/
+*.pt
+testing ai/
+testing ai - Copy/
